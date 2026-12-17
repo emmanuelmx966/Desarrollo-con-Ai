@@ -30,7 +30,7 @@ El documento está modularizado para facilitar su consumo por sistemas RAG (Retr
 - 📂 `04_Infraestructura_y_Ops/`: Contenedores, Kubernetes, IaC, Policy as Code, Instaladores.
 - 📂 `05_Procesos_y_Entregables/`: Checklists, criterios de rechazo, Definition of Done (DoD).
 
-*(Consulta el archivo [`INDICE.md`](./INDICE.md) para el mapa completo de módulos).*
+*(Consulta el archivo [`INDICE.md`](./00-INDICE.md) para el mapa completo de módulos).*
 
 ---
 
